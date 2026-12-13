@@ -1,0 +1,1 @@
+{"name":"jalony-ai-robot","version":"1.0.0","private":true,"description":"JALONY AI Robot voice and text companion","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.21.2"}}
